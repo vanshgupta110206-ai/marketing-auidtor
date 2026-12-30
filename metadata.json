@@ -1,0 +1,6 @@
+{
+  "name": "DWD AI Marketing Auditor",
+  "description": "AI-powered digital marketing audit platform by Digitally Well Done covering SEO, content quality, keyword opportunities, technical SEO, and AI search visibility (GEO & AEO).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
